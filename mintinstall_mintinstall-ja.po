@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://launchpad.net/~linuxmint-translation-team-"
 "japanese\n"
 "POT-Creation-Date: 2025-07-28 13:01+0200\n"
-"PO-Revision-Date: 2026-11-10 22:11+0900\n"
+"PO-Revision-Date: 2026-11-17 05:02+0900\n"
 "Last-Translator: kmyyfz8q <Unknown>\n"
 "Language-Team: Japanese <https://launchpad.net/~linuxmint-translation-team-"
 "japanese>\n"
@@ -447,7 +447,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:39
 msgid "General search options"
-msgstr "全般的な検索の設定"
+msgstr "一般的な検索の設定"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:41
 msgid "Search in packages summary (slower search)"

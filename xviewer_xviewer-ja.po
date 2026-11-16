@@ -17,7 +17,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
 "product=xviewer&keywords=I18N+L10N&component=general\n"
 "POT-Creation-Date: 2026-11-10 11:56+0000\n"
-"PO-Revision-Date: 2026-11-12 04:33+0900\n"
+"PO-Revision-Date: 2026-11-17 05:02+0900\n"
 "Last-Translator: kmyyfz8q <Unknown>\n"
 "Language-Team: Japanese <gnome-translation@gnome.gr.jp>\n"
 "Language: ja\n"
@@ -122,7 +122,7 @@ msgstr "フォルダー:"
 #: ../src/resources/xviewer-image-properties-dialog.ui.h:12
 #: ../src/xviewer-metadata-sidebar.c:495
 msgid "General"
-msgstr "全般"
+msgstr "一般"
 
 #: ../src/resources/xviewer-image-properties-dialog.ui.h:13
 #: ../src/xviewer-metadata-sidebar.c:532 ../src/xviewer-properties-dialog.c:454

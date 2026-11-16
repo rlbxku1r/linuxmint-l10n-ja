@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: MATE Desktop Environment\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-21 15:20+0000\n"
-"PO-Revision-Date: 2025-11-22 21:26+0900\n"
+"PO-Revision-Date: 2026-11-17 05:02+0900\n"
 "Last-Translator: kmyyfz8q <Unknown>\n"
 "Language-Team: Japanese (http://www.transifex.com/mate/MATE/language/ja/)\n"
 "Language: ja\n"
@@ -932,7 +932,7 @@ msgstr "設定"
 
 #: ../shell/ev-preferences-dialog.ui.h:1 ../shell/ev-properties-dialog.c:97
 msgid "General"
-msgstr "全般"
+msgstr "一般"
 
 #: ../shell/ev-preferences-dialog.ui.h:2
 msgid "Maximize window for new documents"
