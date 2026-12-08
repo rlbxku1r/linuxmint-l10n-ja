@@ -7,33 +7,29 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-10-12 17:06+0100\n"
-"PO-Revision-Date: 2026-10-15 04:53+0900\n"
-"Last-Translator: \n"
+"POT-Creation-Date: 2026-12-07 13:57+0000\n"
+"PO-Revision-Date: 2026-12-08 20:35+0900\n"
+"Last-Translator: kmyyfz8q <Unknown>\n"
 "Language-Team: Japanese <ja@li.org>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2026-10-14 19:28+0000\n"
+"X-Launchpad-Export-Date: 2026-12-08 11:04+0000\n"
 "X-Generator: Poedit 3.6\n"
 
-#: data/org.x.unfold.desktop.in:2
-msgid "Unfold"
-msgstr "Unfold"
-
-#: data/org.x.unfold.desktop.in:3
+#: data/org.x.unfold.desktop.in:2 unfold/window.py:107 unfold/window.py:116
 msgid "Archive Manager"
 msgstr "アーカイブマネージャー"
 
-#: data/org.x.unfold.desktop.in:4 unfold/application.py:159
+#: data/org.x.unfold.desktop.in:3 unfold/application.py:147
 msgid "Create, browse and extract archives"
 msgstr "アーカイブを作成・閲覧・展開します"
 
-#: data/org.x.unfold.desktop.in:10
-msgid "archive;zip;tar;7z;rar;compress;extract;unzip;"
-msgstr "archive;zip;tar;7z;rar;compress;extract;unzip;アーカイブ;書庫;圧縮;展開;解凍;"
+#: data/org.x.unfold.desktop.in:9
+msgid "unfold;archive;zip;tar;7z;rar;compress;extract;unzip;"
+msgstr "unfold;archive;zip;tar;7z;rar;compress;extract;unzip;アーカイブ;書庫;圧縮;展開;解凍;"
 
 #: data/nemo/unfold-compress.nemo_action.in:2
 msgid "Compress..."
@@ -59,17 +55,17 @@ msgstr "指定先へ展開..."
 msgid "Extract the selected archive"
 msgstr "選択したアーカイブを展開します"
 
-#: unfold/application.py:125 unfold/window.py:408
+#: unfold/application.py:123 unfold/window.py:407
 msgid "Extract to"
 msgstr "指定先へ展開"
 
-#: unfold/application.py:126 unfold/dialogs.py:23 unfold/dialogs.py:37
-#: unfold/dialogs.py:50 unfold/dialogs.py:65 unfold/dialogs.py:106
-#: unfold/dialogs.py:192 unfold/window.py:358 unfold/window.py:410
+#: unfold/application.py:124 unfold/dialogs.py:23 unfold/dialogs.py:37
+#: unfold/dialogs.py:50 unfold/dialogs.py:69 unfold/dialogs.py:130
+#: unfold/dialogs.py:216 unfold/window.py:357 unfold/window.py:409
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: unfold/application.py:126 unfold/window.py:126 unfold/window.py:410
+#: unfold/application.py:124 unfold/window.py:125 unfold/window.py:409
 msgid "Extract"
 msgstr "展開"
 
@@ -91,7 +87,7 @@ msgstr "すべてアーカイブのものと置き換えますか？"
 msgid "Skip"
 msgstr "スキップ"
 
-#: unfold/dialogs.py:38 unfold/dialogs.py:294
+#: unfold/dialogs.py:38 unfold/dialogs.py:320
 msgid "Replace"
 msgstr "置換"
 
@@ -111,108 +107,108 @@ msgstr "このアーカイブはパスワードで保護されています。"
 msgid "OK"
 msgstr "OK"
 
-#: unfold/dialogs.py:104
+#: unfold/dialogs.py:128
 msgid "Create Archive"
 msgstr "アーカイブを作成"
 
-#: unfold/dialogs.py:107
+#: unfold/dialogs.py:131
 msgid "Create"
 msgstr "作成"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Files…"
 msgstr "ファイルを追加…"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Folder…"
 msgstr "フォルダーを追加…"
 
-#: unfold/dialogs.py:134
+#: unfold/dialogs.py:158
 msgid "Remove"
 msgstr "削除"
 
-#: unfold/dialogs.py:148
+#: unfold/dialogs.py:172
 msgid "Select a folder"
 msgstr "フォルダーを選択"
 
-#: unfold/dialogs.py:152
+#: unfold/dialogs.py:176
 msgid "Optional"
 msgstr "省略可能"
 
-#: unfold/dialogs.py:153
+#: unfold/dialogs.py:177
 msgid "Show"
 msgstr "表示"
 
-#: unfold/dialogs.py:159
+#: unfold/dialogs.py:183
 msgid "Password"
 msgstr "パスワード"
 
-#: unfold/dialogs.py:160 unfold/window.py:202
+#: unfold/dialogs.py:184 unfold/window.py:202
 msgid "Name"
 msgstr "名前"
 
-#: unfold/dialogs.py:160
+#: unfold/dialogs.py:184
 msgid "Format"
 msgstr "形式"
 
-#: unfold/dialogs.py:161
+#: unfold/dialogs.py:185
 msgid "Location"
 msgstr "場所"
 
-#: unfold/dialogs.py:192
+#: unfold/dialogs.py:216
 msgid "Add"
 msgstr "追加"
 
-#: unfold/dialogs.py:198
+#: unfold/dialogs.py:222
 msgid "Add Files"
 msgstr "ファイルを追加"
 
-#: unfold/dialogs.py:201
+#: unfold/dialogs.py:225
 msgid "Add Folder"
 msgstr "フォルダーを追加"
 
-#: unfold/dialogs.py:258
+#: unfold/dialogs.py:282
 msgid "Could not open the archive"
 msgstr "アーカイブを開けませんでした"
 
-#: unfold/dialogs.py:263
+#: unfold/dialogs.py:287
 msgid "Opening"
 msgstr "開いています"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "Wrong password"
 msgstr "パスワードが違います"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "The password was not accepted."
 msgstr "パスワードが違うようです。"
 
-#: unfold/dialogs.py:276
+#: unfold/dialogs.py:301
 msgid "Could not extract"
 msgstr "展開できませんでした"
 
-#: unfold/dialogs.py:281
+#: unfold/dialogs.py:306
 msgid "Extracting"
 msgstr "展開しています"
 
-#: unfold/dialogs.py:293
+#: unfold/dialogs.py:319
 #, python-format
 msgid "“%s” already exists"
 msgstr "すでに “%s” が存在します"
 
-#: unfold/dialogs.py:294
+#: unfold/dialogs.py:320
 msgid "Do you want to replace it?"
 msgstr "置き換えますか？"
 
-#: unfold/dialogs.py:302
+#: unfold/dialogs.py:328
 msgid "Could not create the archive"
 msgstr "アーカイブを作成できませんでした"
 
-#: unfold/dialogs.py:307
+#: unfold/dialogs.py:333
 msgid "Creating"
 msgstr "作成しています"
 
-#: unfold/sevenzip.py:70
+#: unfold/sevenzip.py:98
 msgid ""
 "This archive uses a compression method that 7-Zip cannot read.\n"
 "For rar archives, install the 7zip-rar package."
@@ -280,11 +276,11 @@ msgstr "フォルダー"
 msgid "Binary"
 msgstr "バイナリ"
 
-#: unfold/window.py:119
+#: unfold/window.py:118
 msgid "About"
 msgstr "このアプリケーションについて"
 
-#: unfold/window.py:121
+#: unfold/window.py:120
 msgid "Quit"
 msgstr "終了"
 
@@ -332,31 +328,31 @@ msgid "%d item"
 msgid_plural "%d items"
 msgstr[0] "%d 個のアイテム"
 
-#: unfold/window.py:356
+#: unfold/window.py:355
 msgid "Open Archive"
 msgstr "アーカイブを開く"
 
-#: unfold/window.py:358
+#: unfold/window.py:357
 msgid "Open"
 msgstr "開く"
 
-#: unfold/window.py:360
+#: unfold/window.py:359
 msgid "Archives"
 msgstr "アーカイブ"
 
-#: unfold/window.py:364
+#: unfold/window.py:363
 msgid "All files"
 msgstr "すべてのファイル"
 
-#: unfold/window.py:403
+#: unfold/window.py:402
 msgid "Could not open the file"
 msgstr "ファイルを開けませんでした"
 
-#: unfold/window.py:414
+#: unfold/window.py:413
 #, python-format
 msgid "Extract into a folder named “%s”"
 msgstr "“%s” という名前のフォルダーに展開"
 
-#: unfold/window.py:436
+#: unfold/window.py:435
 msgid "Could not open the folder"
 msgstr "フォルダーを開けませんでした"
