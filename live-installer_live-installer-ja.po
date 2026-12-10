@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: https://launchpad.net/~linuxmint-translation-team-"
 "japanese\n"
-"POT-Creation-Date: 2026-12-05 16:24+0000\n"
-"PO-Revision-Date: 2026-12-06 05:49+0900\n"
+"POT-Creation-Date: 2026-12-09 11:06+0000\n"
+"PO-Revision-Date: 2026-12-10 20:35+0900\n"
 "Last-Translator: kmyyfz8q <Unknown>\n"
 "Language-Team: Japanese <https://launchpad.net/~linuxmint-translation-team-"
 "japanese>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-12-05 20:40+0000\n"
+"X-Launchpad-Export-Date: 2026-12-10 11:12+0000\n"
 "X-Generator: Poedit 3.6\n"
 
 #: usr/lib/live-installer/dialogs.py:53 usr/lib/live-installer/dialogs.py:64
@@ -34,60 +34,60 @@ msgstr "いいえ"
 msgid "Yes"
 msgstr "はい"
 
-#: usr/lib/live-installer/installer.py:69
+#: usr/lib/live-installer/installer.py:79
 msgid "The password could not be set. The installation will stop."
 msgstr "パスワードを設定できませんでした。インストールを中止します。"
 
-#: usr/lib/live-installer/installer.py:378
-#: usr/lib/live-installer/installer.py:606
+#: usr/lib/live-installer/installer.py:399
+#: usr/lib/live-installer/installer.py:605
 msgid "Adding new user to the system"
 msgstr "システムに新しいユーザーを追加しています"
 
-#: usr/lib/live-installer/installer.py:381
-#: usr/lib/live-installer/installer.py:894
+#: usr/lib/live-installer/installer.py:402
+#: usr/lib/live-installer/installer.py:893
 msgid "Setting hostname"
 msgstr "ホスト名を設定しています"
 
-#: usr/lib/live-installer/installer.py:384
-#: usr/lib/live-installer/installer.py:897
+#: usr/lib/live-installer/installer.py:405
+#: usr/lib/live-installer/installer.py:896
 msgid "Setting locale"
 msgstr "地域と言語を設定しています"
 
-#: usr/lib/live-installer/installer.py:387
-#: usr/lib/live-installer/installer.py:900
+#: usr/lib/live-installer/installer.py:408
+#: usr/lib/live-installer/installer.py:899
 msgid "Setting timezone"
 msgstr "タイムゾーンを設定しています"
 
-#: usr/lib/live-installer/installer.py:390
-#: usr/lib/live-installer/installer.py:903
+#: usr/lib/live-installer/installer.py:411
+#: usr/lib/live-installer/installer.py:902
 msgid "Localizing packages"
 msgstr "パッケージの言語を構成しています"
 
-#: usr/lib/live-installer/installer.py:393
-#: usr/lib/live-installer/installer.py:906
+#: usr/lib/live-installer/installer.py:414
+#: usr/lib/live-installer/installer.py:905
 msgid "Installing language support..."
 msgstr "言語サポートをインストールしています..."
 
-#: usr/lib/live-installer/installer.py:396
-#: usr/lib/live-installer/installer.py:941
+#: usr/lib/live-installer/installer.py:417
+#: usr/lib/live-installer/installer.py:940
 msgid "Setting keyboard options"
 msgstr "キーボードのオプションを設定しています"
 
-#: usr/lib/live-installer/installer.py:399
-#: usr/lib/live-installer/installer.py:1014
+#: usr/lib/live-installer/installer.py:420
+#: usr/lib/live-installer/installer.py:1065
 msgid "Cleaning APT"
 msgstr "APT を掃除しています"
 
-#: usr/lib/live-installer/installer.py:404
+#: usr/lib/live-installer/installer.py:425
 msgid "Cleaning OEM configuration"
 msgstr "OEM 構成を掃除しています"
 
-#: usr/lib/live-installer/installer.py:415
-#: usr/lib/live-installer/installer.py:1051 usr/lib/live-installer/main.py:1573
+#: usr/lib/live-installer/installer.py:437
+#: usr/lib/live-installer/installer.py:1103 usr/lib/live-installer/main.py:1575
 msgid "Installation finished"
 msgstr "インストールが完了しました"
 
-#: usr/lib/live-installer/installer.py:441
+#: usr/lib/live-installer/installer.py:463
 msgid ""
 "ERROR: You must first manually mount your target filesystem(s) at /target to "
 "do a custom install!"
@@ -95,48 +95,48 @@ msgstr ""
 "エラー: カスタムインストールを実行する前に、まず対象のファイルシステムを /"
 "target にマウントしてください！"
 
-#: usr/lib/live-installer/installer.py:457
+#: usr/lib/live-installer/installer.py:479
 msgid "Mounting partitions..."
 msgstr "パーティションをマウントしています..."
 
-#: usr/lib/live-installer/installer.py:461
+#: usr/lib/live-installer/installer.py:483
 msgid "Live medium not found!"
 msgstr "ライブメディアが見つかりませんでした！"
 
-#: usr/lib/live-installer/installer.py:519
+#: usr/lib/live-installer/installer.py:541
 msgid "Copying files..."
 msgstr "ファイルをコピーしています..."
 
-#: usr/lib/live-installer/installer.py:525
+#: usr/lib/live-installer/installer.py:547
 msgid "The system files could not be copied to the disk."
 msgstr "システムファイルをディスクにコピーできませんでした。"
 
-#: usr/lib/live-installer/installer.py:527
+#: usr/lib/live-installer/installer.py:549
 msgid "The partition is probably too small."
 msgstr "おそらくパーティションが小さすぎます。"
 
-#: usr/lib/live-installer/installer.py:528
+#: usr/lib/live-installer/installer.py:550
 msgid "The installation will stop."
 msgstr "インストールを中止します。"
 
-#: usr/lib/live-installer/installer.py:532
+#: usr/lib/live-installer/installer.py:554
 msgid "Entering the system..."
 msgstr "システムに入っています..."
 
-#: usr/lib/live-installer/installer.py:587
+#: usr/lib/live-installer/installer.py:586
 msgid "Removing live configuration (packages)"
 msgstr "ライブ構成 (パッケージ) を削除しています"
 
-#: usr/lib/live-installer/installer.py:616
+#: usr/lib/live-installer/installer.py:615
 msgid "Writing filesystem mount information to /etc/fstab"
 msgstr "ファイルシステムのマウント情報を /etc/fstab に書き込んでいます"
 
-#: usr/lib/live-installer/installer.py:640
+#: usr/lib/live-installer/installer.py:639
 #, python-format
 msgid "Creating partitions on %s"
 msgstr "%s にパーティションを作成しています"
 
-#: usr/lib/live-installer/installer.py:661
+#: usr/lib/live-installer/installer.py:660
 #: usr/lib/live-installer/partitioning.py:644
 #, python-format
 msgid ""
@@ -146,11 +146,11 @@ msgstr ""
 "パーティション %s をフォーマットできませんでした。インストールを中止します。"
 "コンピューターを再起動してやり直してください。"
 
-#: usr/lib/live-installer/installer.py:711
+#: usr/lib/live-installer/installer.py:710
 msgid "Formatting partitions..."
 msgstr "パーティションをフォーマットしています..."
 
-#: usr/lib/live-installer/installer.py:718
+#: usr/lib/live-installer/installer.py:717
 #, python-format
 msgid ""
 "The partition %s could not be mounted. The installation will stop. Restart "
@@ -159,7 +159,7 @@ msgstr ""
 "パーティション %s をマウントできませんでした。インストールを中止します。コン"
 "ピューターを再起動してやり直してください。"
 
-#: usr/lib/live-installer/installer.py:722
+#: usr/lib/live-installer/installer.py:721
 #, python-format
 msgid ""
 "The @ subvolume of %s could not be deleted. The installation will stop. "
@@ -168,20 +168,28 @@ msgstr ""
 "%s の @ サブボリュームを削除できませんでした。インストールを中止します。コン"
 "ピューターを再起動してやり直してください。"
 
-#: usr/lib/live-installer/installer.py:750
+#: usr/lib/live-installer/installer.py:749
 #, python-format
 msgid "Mounting %(partition)s on %(mountpoint)s"
 msgstr "%(partition)s を %(mountpoint)s にマウントしています"
 
-#: usr/lib/live-installer/installer.py:912
+#: usr/lib/live-installer/installer.py:911
 msgid "Installing drivers"
 msgstr "ドライバーをインストールしています"
 
-#: usr/lib/live-installer/installer.py:972
+#: usr/lib/live-installer/installer.py:971
 msgid "Installing bootloader"
 msgstr "ブートローダーをインストールしています"
 
-#: usr/lib/live-installer/installer.py:985
+#: usr/lib/live-installer/installer.py:1015
+msgid ""
+"WARNING: The grub bootloader was not installed properly! The installed "
+"system may not boot."
+msgstr ""
+"警告: GRUB ブートローダーを正しくインストールできなかったため、システムが起動"
+"しないかもしれません。"
+
+#: usr/lib/live-installer/installer.py:1036
 msgid ""
 "WARNING: The grub bootloader was not configured properly! You need to "
 "configure it manually."
@@ -189,11 +197,11 @@ msgstr ""
 "警告: GRUB ブートローダーを正しく構成できなかったため、手動での設定が必要で"
 "す。"
 
-#: usr/lib/live-installer/installer.py:1060
+#: usr/lib/live-installer/installer.py:1112
 msgid "Configuring bootloader"
 msgstr "ブートローダーを構成しています"
 
-#: usr/lib/live-installer/installer.py:1069
+#: usr/lib/live-installer/installer.py:1121
 msgid "Checking bootloader"
 msgstr "ブートローダーを確認しています"
 
@@ -203,7 +211,7 @@ msgid "Language"
 msgstr "言語"
 
 #: usr/lib/live-installer/main.py:228 usr/lib/live-installer/main.py:308
-#: usr/lib/live-installer/main.py:637
+#: usr/lib/live-installer/main.py:638
 msgid "Show the password"
 msgstr "パスワードを表示します"
 
@@ -215,11 +223,11 @@ msgstr "レイアウト"
 msgid "Variant"
 msgstr "系統"
 
-#: usr/lib/live-installer/main.py:438 usr/lib/live-installer/main.py:1296
-#: usr/lib/live-installer/main.py:1309 usr/lib/live-installer/main.py:1367
-#: usr/lib/live-installer/main.py:1371 usr/lib/live-installer/main.py:1379
-#: usr/lib/live-installer/main.py:1382 usr/lib/live-installer/main.py:1389
-#: usr/lib/live-installer/main.py:1393 usr/lib/live-installer/main.py:1401
+#: usr/lib/live-installer/main.py:438 usr/lib/live-installer/main.py:1298
+#: usr/lib/live-installer/main.py:1311 usr/lib/live-installer/main.py:1369
+#: usr/lib/live-installer/main.py:1373 usr/lib/live-installer/main.py:1381
+#: usr/lib/live-installer/main.py:1384 usr/lib/live-installer/main.py:1391
+#: usr/lib/live-installer/main.py:1395 usr/lib/live-installer/main.py:1403
 #: usr/lib/live-installer/partitioning.py:264
 #: usr/lib/live-installer/partitioning.py:424
 msgid "Installer"
@@ -295,7 +303,7 @@ msgstr "インストールしています"
 msgid "Expert mode"
 msgstr "上級者モード"
 
-#: usr/lib/live-installer/main.py:466 usr/lib/live-installer/main.py:1584
+#: usr/lib/live-installer/main.py:466 usr/lib/live-installer/main.py:1586
 msgid "Installation paused"
 msgstr "インストールを一時停止しました"
 
@@ -307,8 +315,8 @@ msgstr "終了"
 msgid "Back"
 msgstr "戻る"
 
-#: usr/lib/live-installer/main.py:471 usr/lib/live-installer/main.py:1441
-#: usr/lib/live-installer/main.py:1579
+#: usr/lib/live-installer/main.py:471 usr/lib/live-installer/main.py:1443
+#: usr/lib/live-installer/main.py:1581
 msgid "Next"
 msgstr "次へ"
 
@@ -401,7 +409,7 @@ msgstr "ディスクの中身を消去して %s をインストールします�
 msgid "Disk:"
 msgstr "ディスク:"
 
-#: usr/lib/live-installer/main.py:527 usr/lib/live-installer/main.py:1507
+#: usr/lib/live-installer/main.py:527 usr/lib/live-installer/main.py:1509
 #: usr/share/live-installer/interface.ui:1289
 msgid "All data on the selected disk will be erased."
 msgstr "選択したディスクのデータはすべて消去されます。"
@@ -549,7 +557,7 @@ msgid ""
 "ADVANCED USERS ONLY."
 msgstr "手動でパーティションを設定します。これは「上級者向け」です。"
 
-#: usr/lib/live-installer/main.py:572 usr/lib/live-installer/main.py:1401
+#: usr/lib/live-installer/main.py:572 usr/lib/live-installer/main.py:1403
 #: usr/share/live-installer/interface.ui:2174
 msgid "Before continuing, mount your target filesystem(s) on /target."
 msgstr ""
@@ -659,33 +667,33 @@ msgstr "この欄をハイフン、またはピリオドで開始・終了させ
 msgid "The entry is too short."
 msgstr "入力が短すぎます。"
 
-#: usr/lib/live-installer/main.py:613
+#: usr/lib/live-installer/main.py:614
 msgid "The entry is too long."
 msgstr "入力が長すぎます。"
 
-#: usr/lib/live-installer/main.py:617
+#: usr/lib/live-installer/main.py:618
 msgid "This field contains invalid characters."
 msgstr "この欄に無効な文字が使用されています。"
 
-#: usr/lib/live-installer/main.py:637
+#: usr/lib/live-installer/main.py:638
 msgid "Hide the password"
 msgstr "パスワードを隠します"
 
-#: usr/lib/live-installer/main.py:781
+#: usr/lib/live-installer/main.py:782
 msgid "Quit?"
 msgstr "終了しますか？"
 
-#: usr/lib/live-installer/main.py:781
+#: usr/lib/live-installer/main.py:782
 msgid "Are you sure you want to quit?"
 msgstr "終了しますか？"
 
-#: usr/lib/live-installer/main.py:1109 usr/lib/live-installer/main.py:1558
+#: usr/lib/live-installer/main.py:1110 usr/lib/live-installer/main.py:1560
 #: usr/lib/live-installer/partitioning.py:178
 #: usr/lib/live-installer/partitioning.py:651
 msgid "GB"
 msgstr "GB"
 
-#: usr/lib/live-installer/main.py:1112
+#: usr/lib/live-installer/main.py:1113
 #, python-format
 msgid ""
 "This computer seems to be a laptop. A large swapfile of %(size)s is "
@@ -694,7 +702,7 @@ msgstr ""
 "ノートパソコンをお使いのようです。ハイバネーションを活用するため、大きめな "
 "%(size)s のスワップファイルをおすすめします。"
 
-#: usr/lib/live-installer/main.py:1114
+#: usr/lib/live-installer/main.py:1115
 #, python-format
 msgid ""
 "This computer seems to be a laptop, but there is not enough disk space for "
@@ -703,7 +711,7 @@ msgstr ""
 "ノートパソコンをお使いのようですが、ハイバネーション用の十分なディスク領域が"
 "ありません。%(size)s のスワップファイルをおすすめします。"
 
-#: usr/lib/live-installer/main.py:1116
+#: usr/lib/live-installer/main.py:1117
 #, python-format
 msgid ""
 "This computer doesn't seem to be a laptop, so you probably don't need "
@@ -712,45 +720,45 @@ msgstr ""
 "デスクトップパソコンをお使いのようなので、ハイバネーションも必要ないと思われ"
 "ます。小さめな %(size)s のスワップファイルをおすすめします。"
 
-#: usr/lib/live-installer/main.py:1286
+#: usr/lib/live-installer/main.py:1288
 msgid "Unmount required"
 msgstr "アンマウントが必要です"
 
-#: usr/lib/live-installer/main.py:1287
+#: usr/lib/live-installer/main.py:1289
 msgid "The following partitions must be unmounted before proceeding:"
 msgstr "先へ進む前に、これらのパーティションをアンマウントする必要があります:"
 
-#: usr/lib/live-installer/main.py:1289
+#: usr/lib/live-installer/main.py:1291
 msgid "Unmount"
 msgstr "アンマウント"
 
-#: usr/lib/live-installer/main.py:1289
+#: usr/lib/live-installer/main.py:1291
 #: usr/lib/live-installer/partitioning.py:853
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: usr/lib/live-installer/main.py:1296
+#: usr/lib/live-installer/main.py:1298
 msgid "Failed to unmount one or more partitions."
 msgstr "一部パーティションのアンマウントに失敗しました。"
 
-#: usr/lib/live-installer/main.py:1309
+#: usr/lib/live-installer/main.py:1311
 msgid "Please choose a language"
 msgstr "言語を選択してください"
 
-#: usr/lib/live-installer/main.py:1340 usr/lib/live-installer/main.py:1408
+#: usr/lib/live-installer/main.py:1342 usr/lib/live-installer/main.py:1410
 msgid "Install"
 msgstr "インストール"
 
-#: usr/lib/live-installer/main.py:1346
+#: usr/lib/live-installer/main.py:1348
 msgid "Warning"
 msgstr "警告"
 
-#: usr/lib/live-installer/main.py:1346
+#: usr/lib/live-installer/main.py:1348
 #, python-format
 msgid "This will delete all the data on %s. Are you sure?"
 msgstr "%s にあるデータはすべて削除されます。よろしいですか？"
 
-#: usr/lib/live-installer/main.py:1367
+#: usr/lib/live-installer/main.py:1369
 #, python-format
 msgid ""
 "The partition assigned to %s must be formatted. Please select a format for "
@@ -759,13 +767,13 @@ msgstr ""
 "%s に割り当てたパーティションはフォーマットする必要があります。フォーマットす"
 "る形式を選択してください。"
 
-#: usr/lib/live-installer/main.py:1371
+#: usr/lib/live-installer/main.py:1373
 #, python-format
 msgid "One of the partitions needs to have %s set as its mount point."
 msgstr ""
 "マウントポイントを %s に設定したパーティションをひとつ用意してください。"
 
-#: usr/lib/live-installer/main.py:1379
+#: usr/lib/live-installer/main.py:1381
 #, python-format
 msgid ""
 "%s is not an EFI System Partition. Please edit the partition type or flags, "
@@ -774,21 +782,21 @@ msgstr ""
 "%s は EFI システムパーティションではありません。パーティションの種類やフラグ"
 "を編集するか、別のパーティションを選択してください。"
 
-#: usr/lib/live-installer/main.py:1382
+#: usr/lib/live-installer/main.py:1384
 #, python-format
 msgid "The EFI partition (%s) is too small. It must be at least 35MB."
 msgstr "EFI パーティション (%s) が小さすぎます。最低でも 35MB は必要です。"
 
-#: usr/lib/live-installer/main.py:1389
+#: usr/lib/live-installer/main.py:1391
 #, python-format
 msgid "The EFI partition (%s) must be formatted as vfat."
 msgstr "EFI パーティション (%s) は vfat でフォーマットしてください。"
 
-#: usr/lib/live-installer/main.py:1393
+#: usr/lib/live-installer/main.py:1395
 msgid "Please select an EFI partition."
 msgstr "EFI パーティションを選択してください。"
 
-#: usr/lib/live-installer/main.py:1393
+#: usr/lib/live-installer/main.py:1395
 msgid ""
 "An EFI system partition is needed with the following requirements:\n"
 "\n"
@@ -812,104 +820,104 @@ msgstr ""
 "置することをおすすめします。\n"
 " "
 
-#: usr/lib/live-installer/main.py:1474
+#: usr/lib/live-installer/main.py:1476
 msgid "On"
 msgstr "オン"
 
-#: usr/lib/live-installer/main.py:1474
+#: usr/lib/live-installer/main.py:1476
 msgid "Off"
 msgstr "オフ"
 
-#: usr/lib/live-installer/main.py:1526
+#: usr/lib/live-installer/main.py:1528
 msgid "Localization"
 msgstr "地域と言語"
 
-#: usr/lib/live-installer/main.py:1527
+#: usr/lib/live-installer/main.py:1529
 msgid "Language: "
 msgstr "言語: "
 
-#: usr/lib/live-installer/main.py:1528
+#: usr/lib/live-installer/main.py:1530
 msgid "Timezone: "
 msgstr "タイムゾーン: "
 
-#: usr/lib/live-installer/main.py:1529
+#: usr/lib/live-installer/main.py:1531
 msgid "Keyboard layout: "
 msgstr "キーボードレイアウト: "
 
-#: usr/lib/live-installer/main.py:1531
+#: usr/lib/live-installer/main.py:1533
 msgid "User settings"
 msgstr "ユーザー設定"
 
-#: usr/lib/live-installer/main.py:1532
+#: usr/lib/live-installer/main.py:1534
 msgid "Real name: "
 msgstr "名前: "
 
-#: usr/lib/live-installer/main.py:1533
+#: usr/lib/live-installer/main.py:1535
 msgid "Username: "
 msgstr "ユーザー名: "
 
-#: usr/lib/live-installer/main.py:1534
+#: usr/lib/live-installer/main.py:1536
 msgid "Automatic login: "
 msgstr "自動ログイン: "
 
-#: usr/lib/live-installer/main.py:1535
+#: usr/lib/live-installer/main.py:1537
 msgid "Home encryption: "
 msgstr "ホームの暗号化: "
 
-#: usr/lib/live-installer/main.py:1537
+#: usr/lib/live-installer/main.py:1539
 msgid "System settings"
 msgstr "システム設定"
 
-#: usr/lib/live-installer/main.py:1538
+#: usr/lib/live-installer/main.py:1540
 msgid "Computer's name: "
 msgstr "コンピューター名: "
 
-#: usr/lib/live-installer/main.py:1541
+#: usr/lib/live-installer/main.py:1543
 msgid "Filesystem operations"
 msgstr "ファイルシステム操作"
 
-#: usr/lib/live-installer/main.py:1542
+#: usr/lib/live-installer/main.py:1544
 #, python-format
 msgid "Install bootloader on %s"
 msgstr "ブートローダーを %s にインストール"
 
-#: usr/lib/live-installer/main.py:1542
+#: usr/lib/live-installer/main.py:1544
 msgid "Do not install bootloader"
 msgstr "ブートローダーをインストールしない"
 
-#: usr/lib/live-installer/main.py:1544
+#: usr/lib/live-installer/main.py:1546
 msgid "Use already-mounted /target."
 msgstr "すでにマウントしている /target を使用する。"
 
-#: usr/lib/live-installer/main.py:1546
+#: usr/lib/live-installer/main.py:1548
 #, python-format
 msgid "Automated installation on %s"
 msgstr "%s に自動インストール"
 
-#: usr/lib/live-installer/main.py:1547
+#: usr/lib/live-installer/main.py:1549
 msgid "Disk Encryption: "
 msgstr "ディスクの暗号化: "
 
-#: usr/lib/live-installer/main.py:1551
+#: usr/lib/live-installer/main.py:1553
 #, python-format
 msgid "Replace the @ subvolume of %s and keep the other subvolumes"
 msgstr "%s の @ サブボリュームを上書きし、それ以外のサブボリュームは維持"
 
-#: usr/lib/live-installer/main.py:1553
+#: usr/lib/live-installer/main.py:1555
 #, python-format
 msgid "Format %(path)s as %(filesystem)s"
 msgstr "%(path)s を %(filesystem)s でフォーマット"
 
-#: usr/lib/live-installer/main.py:1556
+#: usr/lib/live-installer/main.py:1558
 #, python-format
 msgid "Mount %(path)s as %(mount)s"
 msgstr "%(path)s を %(mount)s にマウント"
 
-#: usr/lib/live-installer/main.py:1558
+#: usr/lib/live-installer/main.py:1560
 msgid "Swapfile: "
 msgstr "スワップファイル: "
 
-#: usr/lib/live-installer/main.py:1573
+#: usr/lib/live-installer/main.py:1575
 msgid ""
 "The installation is now complete. Do you want to restart your computer to "
 "use the new system?"
@@ -917,7 +925,7 @@ msgstr ""
 "インストールが完了しました。コンピューターを再起動し、新しいシステムを使用し"
 "ますか？"
 
-#: usr/lib/live-installer/main.py:1584
+#: usr/lib/live-installer/main.py:1586
 msgid ""
 "The installation is now paused. Please read the instructions on the page "
 "carefully before clicking Next to finish the installation."
@@ -925,11 +933,11 @@ msgstr ""
 "インストールを一時停止しました。先へ進む前に、ページの説明をよく読んでくださ"
 "い。"
 
-#: usr/lib/live-installer/main.py:1608
+#: usr/lib/live-installer/main.py:1610
 msgid "OEM config error"
 msgstr "OEM の構成エラー"
 
-#: usr/lib/live-installer/main.py:1663
+#: usr/lib/live-installer/main.py:1665
 msgid "Installation error"
 msgstr "インストールエラー"
 
